@@ -1219,85 +1219,87 @@
     }
   ],
   "mensa": {
-    "woche": "30.11. – 04.12.2026",
-    "kw": "KW 49",
+    "woche": "07.12. – 11.12.2026",
+    "kw": "KW 50",
     "tage": [
       {
         "tag": "Montag",
-        "datum": "30.11.2026",
+        "datum": "07.12.2026",
         "gerichte": [
           {
             "kategorie": "Tagesgericht",
-            "name": "Die Römer \"Pulmentum\" Römischer Graupeneintopf mit Wurzelgemüse und Kartoffeln ein Geflügelkräuerbällchen",
+            "name": "Geflügelbratwurst mit Bratensauce dazu Kartoffelstampf",
             "codes": [],
             "komponenten": [
               {
-                "text": "Gemüseeintopf",
+                "text": "Geflügelbratwurst",
+                "codes": [],
+                "dge": false
+              },
+              {
+                "text": "Bratensauce",
                 "codes": [
-                  "I"
+                  "1"
                 ],
                 "dge": false
               },
               {
-                "text": "Geflügelbällchen",
+                "text": "Kartoffelstampf",
                 "codes": [
-                  "8",
-                  "A",
-                  "A1",
-                  "C",
-                  "I"
+                  "G"
                 ],
                 "dge": false
               }
             ],
-            "naehrwerte": "Xylit: / Kilokalorien: 268,1kcal / Kilojoule: 721,3kJ / KH: 13,8g / Eiweiß (Protein): 19,3g / Fett: 3,5g / mehrfach ungesättigte Fettsäuren: 0,4g / Zucker: g"
+            "naehrwerte": "Fett: 14,6g / davon gesättigte Fettsäuren: 7g / KH: 17,6g / Zucker: g / Kilokalorien: 295,4kcal / Salz: 1,7g / Kilojoule: 1233kJ / Eiweiß (Protein): 18,6g"
           },
           {
             "kategorie": "Vegetarisch",
-            "name": "Chili sin Carne mit Soja Mais Bohnen dazu Baguette",
+            "name": "Vegetarische Tortellini mit Gemüsefüllung in Käserahmsauce",
             "codes": [],
             "komponenten": [
               {
-                "text": "Chili con carne",
-                "codes": [
-                  "A",
-                  "A3",
-                  "F",
-                  "I"
-                ],
+                "text": "Tortellini",
+                "codes": [],
                 "dge": false
               },
               {
-                "text": "Baguette",
+                "text": "Käsesauce",
                 "codes": [
-                  "A",
-                  "A1",
-                  "K"
+                  "G",
+                  "I"
                 ],
                 "dge": false
               }
             ],
-            "naehrwerte": "Fett: 0,5g / davon gesättigte Fettsäuren: 0,1g / KH: 6,7g / Zucker: g / Kilokalorien: 304,3kcal / Salz: 0,1g / Kilojoule: 1204,7kJ / Eiweiß (Protein): 53,2g"
+            "naehrwerte": "Fett: 9,5g / davon gesättigte Fettsäuren: 5,7g / KH: 23,3g / Zucker: g / Kilokalorien: 253,1kcal / Salz: 0,7g / Kilojoule: 1125,6kJ / Eiweiß (Protein): 8,9g"
           },
           {
             "kategorie": "Gemüse",
-            "name": "Vichykarotten",
+            "name": "Rahmsauerkraut",
             "codes": [
+              "1",
+              "G",
               "I"
             ],
-            "komponenten": [],
-            "naehrwerte": "Fett: 0g / davon gesättigte Fettsäuren: 0g / KH: 0,2g / Zucker: 0g / Kilokalorien: 30,2kcal / Salz: 0g / Kilojoule: 5kJ / Eiweiß (Protein): 29,1mg"
+            "komponenten": [
+              {
+                "text": "Nährwerte",
+                "codes": [],
+                "dge": false
+              }
+            ],
+            "naehrwerte": ""
           },
           {
             "kategorie": "Salat",
-            "name": "Wachsbohnensalat",
+            "name": "Bunter Blattsalat Lollo Rosso/Bionda Eichblatt mit Joghurtdressing",
             "codes": [
-              "3",
-              "5",
-              "L"
+              "C",
+              "G"
             ],
             "komponenten": [],
-            "naehrwerte": "Fett: 0,2g / davon gesättigte Fettsäuren: 0g / KH: 4,2g / Zucker: 0g / Kilokalorien: 33,4kcal / Salz: 0g / Kilojoule: 143,1kJ / Eiweiß (Protein): 1,5g"
+            "naehrwerte": "Fett: 3,4g / davon gesättigte Fettsäuren: 0,7g / KH: 2,5g / Zucker: 2g / Kilokalorien: 45kcal / Salz: 0,3g / Kilojoule: 186,1kJ / Eiweiß (Protein): 1g"
           },
           {
             "kategorie": "Pizza & Pasta",
@@ -1325,14 +1327,20 @@
                 "dge": false
               }
             ],
-            "naehrwerte": "Xylit: / Kilokalorien: 91,8kcal / Kilojoule: 246,2kJ / KH: 9,3g / Eiweiß (Protein): 0,9g / Fett: 1g / mehrfach ungesättigte Fettsäuren: 0,4g / Zucker: 0g"
+            "naehrwerte": "Fett: 11,5g / davon gesättigte Fettsäuren: 3,6g / KH: 80,5g / Zucker: 0g / Kilokalorien: 542,8kcal / Salz: 0,5g / Kilojoule: 2278,4kJ / Eiweiß (Protein): 24,7g"
           },
           {
             "kategorie": "Dessert",
-            "name": "Angerührter Quark mit süßem Honig",
+            "name": "Stracciatellajoghurt",
             "codes": [],
-            "komponenten": [],
-            "naehrwerte": "Xylit: / Kilokalorien: 91,8kcal / Kilojoule: 246,2kJ / KH: 9,3g / Eiweiß (Protein): 0,9g / Fett: 1g / mehrfach ungesättigte Fettsäuren: 0,4g / Zucker: 0g"
+            "komponenten": [
+              {
+                "text": "Nährwerte",
+                "codes": [],
+                "dge": false
+              }
+            ],
+            "naehrwerte": ""
           },
           {
             "kategorie": "Obst",
@@ -1345,24 +1353,24 @@
       },
       {
         "tag": "Dienstag",
-        "datum": "01.12.2026",
+        "datum": "08.12.2026",
         "gerichte": []
       },
       {
         "tag": "Mittwoch",
-        "datum": "02.12.2026",
+        "datum": "09.12.2026",
         "gerichte": [
           {
             "kategorie": "Tagesgericht",
-            "name": "Die Könige im Barock \"Königliches Hähnchenfrikassee\" mit Erbsen Möhren und Spargelstücken in der Reisburg",
+            "name": "2 Stück Geflügel Wienerwürstchen dazu bunter Nudelsalat",
             "codes": [],
             "komponenten": [
               {
-                "text": "Hühnerfrikassee",
+                "text": "Geflügel Wiener",
                 "codes": [
-                  "A",
-                  "C",
-                  "F",
+                  "2",
+                  "3",
+                  "8",
                   "G",
                   "I",
                   "J"
@@ -1370,56 +1378,66 @@
                 "dge": false
               },
               {
-                "text": "Reis",
-                "codes": [],
+                "text": "Nudelsalat",
+                "codes": [
+                  "2",
+                  "A",
+                  "A1",
+                  "J"
+                ],
                 "dge": false
               }
             ],
-            "naehrwerte": "Xylit: / Kilokalorien: 565,6kcal / Kilojoule: 2466kJ / KH: 86,6g / Eiweiß (Protein): 8,4g / Fett: 0,7g / mehrfach ungesättigte Fettsäuren: 0,8g / Zucker: 0g"
+            "naehrwerte": "Fett: 2,8g / davon gesättigte Fettsäuren: 1,1g / KH: 65,6g / Zucker: 0g / Kilokalorien: 568,4kcal / Salz: 0,1g / Kilojoule: 2442,1kJ / Eiweiß (Protein): 7,5g"
           },
           {
             "kategorie": "Vegetarisch",
-            "name": "Allgäuer Käsespätzle mit Röstzwiebeln und Sahnesauce",
+            "name": "Blumenkohl-Käse Bratling mit Kräuterquark und Cous Cous",
             "codes": [],
             "komponenten": [
               {
-                "text": "Käsespätzle",
+                "text": "Blumenkohl - Käse Medaillon",
+                "codes": [],
+                "dge": false
+              },
+              {
+                "text": "Kräuter Quark",
                 "codes": [
-                  "G"
+                  "3",
+                  "5",
+                  "G",
+                  "L"
                 ],
                 "dge": false
               },
               {
-                "text": "Sahne Sauce",
+                "text": "Cous Cous",
                 "codes": [
-                  "G",
+                  "A",
                   "I"
                 ],
                 "dge": false
               }
             ],
-            "naehrwerte": "Fett: 13,1g / davon gesättigte Fettsäuren: 7,5g / KH: 39,3g / Zucker: 0g / Kilokalorien: 412,6kcal / Salz: 1g / Kilojoule: 1719,4kJ / Eiweiß (Protein): 16,5g"
+            "naehrwerte": "Fett: 10,5g / davon gesättigte Fettsäuren: 1,6g / KH: 5,1g / Zucker: 0,1g / Kilokalorien: 500,7kcal / Salz: 0,1g / Kilojoule: 619,2kJ / Eiweiß (Protein): 3,8g"
           },
           {
             "kategorie": "Gemüse",
-            "name": "Buschbohnen",
-            "codes": [
-              "I"
-            ],
+            "name": "Mischgemüse Erbsen, Möhren",
+            "codes": [],
             "komponenten": [],
-            "naehrwerte": "Fett: 0g / davon gesättigte Fettsäuren: 0g / KH: 4,3g / Zucker: g / Kilokalorien: 32,2kcal / Salz: 0g / Kilojoule: 141,3kJ / Eiweiß (Protein): 49,7mg"
+            "naehrwerte": ""
           },
           {
             "kategorie": "Salat",
-            "name": "Gurkensalat Rahm",
+            "name": "Eisbergsalat Dressing American",
             "codes": [
-              "3",
-              "5",
-              "G",
-              "L"
+              "1",
+              "C",
+              "J"
             ],
             "komponenten": [],
-            "naehrwerte": "Fett: 2,5g / davon gesättigte Fettsäuren: 1,6g / KH: 4,7g / Zucker: g / Kilokalorien: 70,3kcal / Salz: 0g / Kilojoule: 299,7kJ / Eiweiß (Protein): 685,2mg"
+            "naehrwerte": "Fett: 6,5g / davon gesättigte Fettsäuren: 0,6g / KH: 5,4g / Zucker: g / Kilokalorien: 85,2kcal / Salz: 0,5g / Kilojoule: 353,5kJ / Eiweiß (Protein): 954,3mg"
           },
           {
             "kategorie": "Pizza & Pasta",
@@ -1451,10 +1469,12 @@
           },
           {
             "kategorie": "Dessert",
-            "name": "Fürstlicher Beerenkompott mit einem Klecks Vanillepudding",
-            "codes": [],
+            "name": "Fruchtquark Apfel Pfirsich",
+            "codes": [
+              "G"
+            ],
             "komponenten": [],
-            "naehrwerte": "Xylit: / Kilokalorien: 130,2kcal / Kilojoule: 546kJ / KH: 26,4g / Eiweiß (Protein): 1,8g / Fett: 1,7g / mehrfach ungesättigte Fettsäuren: 0,1g / Zucker:"
+            "naehrwerte": ""
           },
           {
             "kategorie": "Obst",
@@ -1467,76 +1487,88 @@
       },
       {
         "tag": "Donnerstag",
-        "datum": "03.12.2026",
+        "datum": "10.12.2026",
         "gerichte": [
           {
             "kategorie": "Tagesgericht",
-            "name": "Bei Opa und Oma Höhrnchennudel Auflauf mit Mischgemüse in milder Tomatensauce mit Käse überbacken",
+            "name": "2 St Fleischklößchen Geflügel in Tomatensauce mit Vollkornreis",
             "codes": [],
             "komponenten": [
               {
-                "text": "Nudelauflauf",
+                "text": "Geflügelkräuterbällchen",
                 "codes": [
-                  "A",
-                  "A1",
-                  "G",
-                  "I"
-                ],
-                "dge": false
-              }
-            ],
-            "naehrwerte": "Xylit: / Kilokalorien: 783kcal / Kilojoule: 3298,3kJ / KH: 80,4g / Eiweiß (Protein): 30,2g / Fett: 33,4g / mehrfach ungesättigte Fettsäuren: 4g / Zucker: g"
-          },
-          {
-            "kategorie": "Vegetarisch",
-            "name": "Eieromelette dazu Rahmspinat und Salzkartoffeln",
-            "codes": [],
-            "komponenten": [
-              {
-                "text": "Eieromelett",
-                "codes": [
+                  "8",
                   "A",
                   "A1",
                   "C",
-                  "G"
-                ],
-                "dge": false
-              },
-              {
-                "text": "Rahmspinat",
-                "codes": [
-                  "G",
                   "I"
                 ],
                 "dge": false
               },
               {
-                "text": "Salzkartoffeln",
+                "text": "Tomaten Basilikumsauce",
+                "codes": [
+                  "1",
+                  "I"
+                ],
+                "dge": false
+              },
+              {
+                "text": "Vollkornreis",
                 "codes": [],
                 "dge": false
               }
             ],
-            "naehrwerte": "Fett: 9,4g / davon gesättigte Fettsäuren: 1,9g / KH: 32,4g / Zucker: g / Kilokalorien: 335,1kcal / Salz: 1,4g / Kilojoule: 1421,4kJ / Eiweiß (Protein): 15,9g"
+            "naehrwerte": "Fett: 1,9g / davon gesättigte Fettsäuren: 0,5g / KH: 66g / Zucker: 0g / Kilokalorien: 511,9kcal / Salz: 0g / Kilojoule: 1346,7kJ / Eiweiß (Protein): 6,3g"
+          },
+          {
+            "kategorie": "Vegetarisch",
+            "name": "Mailänder Gnocchi Pfanne mit Paprika, Zucchini, und Zwiebeln dazu Tomatensauce",
+            "codes": [],
+            "komponenten": [
+              {
+                "text": "Gnochipfanne",
+                "codes": [
+                  "A",
+                  "A1",
+                  "C"
+                ],
+                "dge": false
+              },
+              {
+                "text": "Tomaten Basilikumsauce",
+                "codes": [
+                  "1",
+                  "I"
+                ],
+                "dge": false
+              }
+            ],
+            "naehrwerte": "Fett: 12,8g / davon gesättigte Fettsäuren: 2,5g / KH: 130,9g / Zucker: g / Kilokalorien: 701,7kcal / Salz: 3,9g / Kilojoule: 2970,4kJ / Eiweiß (Protein): 12,5g"
           },
           {
             "kategorie": "Gemüse",
-            "name": "Rahmspinat",
-            "codes": [
-              "G",
-              "I"
+            "name": "Blumenkohl",
+            "codes": [],
+            "komponenten": [
+              {
+                "text": "Fett: 0,6g / davon gesättigte Fettsäuren: 0,2g / KH: 14,7g / Zucker: / Kilokalorien: 99,2kcal / Salz: 0g / Kilojoule: 415,6kJ / Eiweiß (Protein): 8,2g",
+                "codes": [],
+                "dge": false
+              }
             ],
-            "komponenten": [],
-            "naehrwerte": "Fett: 0,3g / davon gesättigte Fettsäuren: 0g / KH: 5,7g / Zucker: 0g / Kilokalorien: 76,6kcal / Salz: 0,1g / Kilojoule: 345,1kJ / Eiweiß (Protein): 2,5g"
+            "naehrwerte": ""
           },
           {
             "kategorie": "Salat",
-            "name": "Bunter Blattsalat Lollo Rosso/Bionda Eichblatt mit Joghurtdressing",
+            "name": "Gurkensalat",
             "codes": [
-              "C",
-              "G"
+              "3",
+              "5",
+              "L"
             ],
             "komponenten": [],
-            "naehrwerte": "Fett: 3,5g / davon gesättigte Fettsäuren: 0,7g / KH: 3,6g / Zucker: 2g / Kilokalorien: 52,6kcal / Salz: 0,3g / Kilojoule: 218,8kJ / Eiweiß (Protein): 1,5g"
+            "naehrwerte": "Fett: 0,2g / davon gesättigte Fettsäuren: 0g / KH: 3,5g / Zucker: g / Kilokalorien: 34,8kcal / Salz: 0g / Kilojoule: 150,7kJ / Eiweiß (Protein): 469,2mg"
           },
           {
             "kategorie": "Pizza & Pasta",
@@ -1576,10 +1608,21 @@
           },
           {
             "kategorie": "Dessert",
-            "name": "Cremiges Quarkdessert mit Cocktailfrüchten",
-            "codes": [],
-            "komponenten": [],
-            "naehrwerte": "Xylit: / Kilokalorien: 97kcal / Kilojoule: / KH: / Eiweiß (Protein): 0g / Fett: 0g / mehrfach ungesättigte Fettsäuren: / Zucker: 0g"
+            "name": "Kuchenstück",
+            "codes": [
+              "A",
+              "A1",
+              "C",
+              "G"
+            ],
+            "komponenten": [
+              {
+                "text": "Fett: 0,2g / davon gesättigte Fettsäuren: 0,1g / KH: 9,5g / Zucker: g / Kilokalorien: 91,2kcal / Salz: 0,1g / Kilojoule: 391,1kJ / Eiweiß (Protein): 12g",
+                "codes": [],
+                "dge": false
+              }
+            ],
+            "naehrwerte": ""
           },
           {
             "kategorie": "Obst",
@@ -1592,30 +1635,14 @@
       },
       {
         "tag": "Freitag",
-        "datum": "04.12.2026",
-        "gerichte": [
-          {
-            "kategorie": "Dessert",
-            "name": "Beerenquark",
-            "codes": [
-              "G"
-            ],
-            "komponenten": [],
-            "naehrwerte": "Fett: 0,2g / davon gesättigte Fettsäuren: 0,1g / KH: 10,1g / Zucker: / Kilokalorien: 83,4kcal / Salz: 0,1g / Kilojoule: 349,9kJ / Eiweiß (Protein): 9,6g"
-          },
-          {
-            "kategorie": "Obst",
-            "name": "Mandarine",
-            "codes": [],
-            "komponenten": [],
-            "naehrwerte": "Kilokalorien: 61kcal / KH: 10,8g / BE: 0,9BE / Fett: 0,6g / Zucker: g / Salz: 0g / davon gesättigte Fettsäuren: 0,1g / Kilojoule: 255kJ"
-          }
-        ]
+        "datum": "11.12.2026",
+        "gerichte": []
       }
     ],
     "hinweise": [
       "Bis zur angestrebten Zertifizierung durch die Deutsche Gesellschaft für Ernährung sind die Hauptkomponenten der jeweiligen Gerichte grün markiert",
       "Die grün hinterlegten Komponenten entsprechen dem „DGE-Qualitätsstandard für die Verpflegung in Schulen“ und wurden von der Deutschen Gesellschaft für Ernährung e.V. (DGE) als eine Menülinie zertifiziert und mit dem DGE-Logo ausgezeichnet.",
+      "Alle Angaben basieren auf der Grundlage unserer Rezepturen. Bei Fragen, Wünschen oder Anregungen wenden Sie sich bitte an den Betriebsleiter. Änderungen im Speiseplan sind vorbehalten. Wir sind ein EU-zertifizierter Auslieferungsbetrieb.",
       "Alle Angaben basieren auf der Grundlage unserer Rezepturen. Bei Fragen, Wünschen oder Anregungen wenden Sie sich bitte an den Betriebsleiter. Änderungen im Speiseplan sind vorbehalten. Wir sind ein EU-zertifizierter Auslieferungsbetrieb.",
       "Alle Angaben basieren auf der Grundlage unserer Rezepturen. Bei Fragen, Wünschen oder Anregungen wenden Sie sich bitte an den Betriebsleiter. Änderungen im Speiseplan sind vorbehalten. Wir sind ein EU-zertifizierter Auslieferungsbetrieb."
     ],
@@ -1717,10 +1744,98 @@
         },
         {
           "code": "N",
+          "text": "enthält Weichtiere 1 mit Farbstoff"
+        },
+        {
+          "code": "2",
+          "text": "mit Konservierungsstoff"
+        },
+        {
+          "code": "3",
+          "text": "mit Antioxidationsmittel"
+        },
+        {
+          "code": "4",
+          "text": "mit Geschmacksverstärker"
+        },
+        {
+          "code": "5",
+          "text": "geschwefelt"
+        },
+        {
+          "code": "6",
+          "text": "geschwärzt"
+        },
+        {
+          "code": "7",
+          "text": "gewachst"
+        },
+        {
+          "code": "8",
+          "text": "mit Phosphat"
+        },
+        {
+          "code": "9",
+          "text": "mit Süßungsmittel(n)"
+        },
+        {
+          "code": "10",
+          "text": "mit einer Zuckerart und Süßungsmittel Allergene und daraus hergestellte Erzeugnisse: A enthält Gluten - A1 aus Weizen, A2 aus Roggen, A3 aus Gerste, A4 aus Hafer, A5 aus Dinkel"
+        },
+        {
+          "code": "B",
+          "text": "enthält Krebstiere"
+        },
+        {
+          "code": "C",
+          "text": "enthält Ei"
+        },
+        {
+          "code": "D",
+          "text": "enthält Fisch"
+        },
+        {
+          "code": "E",
+          "text": "enthält Erdnüsse"
+        },
+        {
+          "code": "F",
+          "text": "enthält Soja"
+        },
+        {
+          "code": "G",
+          "text": "enthält Milch einschl. Laktose"
+        },
+        {
+          "code": "H",
+          "text": "enthält Schalenfrüchte - H1 aus Mandeln, H2 aus Haselnuss, H3 aus Walnuss, H4 aus Cashewnuss, H5 aus Pekanuss, H6 aus Paranuss, H7 aus Pistazie, H8 aus Macadamianuss"
+        },
+        {
+          "code": "I",
+          "text": "enthält Sellerie"
+        },
+        {
+          "code": "J",
+          "text": "enthält Senf"
+        },
+        {
+          "code": "K",
+          "text": "enthält Sesam"
+        },
+        {
+          "code": "L",
+          "text": "enthält Schwefeldioxid; Sulfite"
+        },
+        {
+          "code": "M",
+          "text": "enthält Lupine"
+        },
+        {
+          "code": "N",
           "text": "enthält Weichtiere"
         }
       ]
     }
   },
-  "generatedAt": "2026-12-03T19:27:26.448Z"
+  "generatedAt": "2026-12-04T07:05:12.782Z"
 }
