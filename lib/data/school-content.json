@@ -1219,48 +1219,50 @@
     }
   ],
   "mensa": {
-    "woche": "07.12. – 11.12.2026",
-    "kw": "KW 50",
+    "woche": "14.12. – 18.12.2026",
+    "kw": "KW 51",
     "tage": [
       {
         "tag": "Montag",
-        "datum": "07.12.2026",
+        "datum": "14.12.2026",
         "gerichte": [
           {
             "kategorie": "Tagesgericht",
-            "name": "Geflügelbratwurst mit Bratensauce dazu Kartoffelstampf",
+            "name": "Natur gebratene Hähnchenbrust mit fruchtiger Tomatensauce dazu Kräuterkartoffeln",
             "codes": [],
             "komponenten": [
               {
-                "text": "Geflügelbratwurst",
+                "text": "Hähnchenbrust",
                 "codes": [],
                 "dge": false
               },
               {
-                "text": "Bratensauce",
-                "codes": [
-                  "1"
-                ],
+                "text": "Tomatensauce",
+                "codes": [],
                 "dge": false
               },
               {
-                "text": "Kartoffelstampf",
-                "codes": [
-                  "G"
-                ],
+                "text": "Salzkartoffeln",
+                "codes": [],
                 "dge": false
               }
             ],
-            "naehrwerte": "Fett: 14,6g / davon gesättigte Fettsäuren: 7g / KH: 17,6g / Zucker: g / Kilokalorien: 295,4kcal / Salz: 1,7g / Kilojoule: 1233kJ / Eiweiß (Protein): 18,6g"
+            "naehrwerte": "Fett: 3g / davon gesättigte Fettsäuren: 0,6g / KH: 27g / Zucker: g / Kilokalorien: 251kcal / Salz: 0,7g / Kilojoule: 1088,9kJ / Eiweiß (Protein): 28g"
           },
           {
             "kategorie": "Vegetarisch",
-            "name": "Vegetarische Tortellini mit Gemüsefüllung in Käserahmsauce",
+            "name": "2 Stück vegetarische Klopse in Käse-Sahnesauce mit Vollkornnudeln",
             "codes": [],
             "komponenten": [
               {
-                "text": "Tortellini",
-                "codes": [],
+                "text": "2 St vegetarische Bällchen Klopse",
+                "codes": [
+                  "A",
+                  "A1",
+                  "C",
+                  "F",
+                  "I"
+                ],
                 "dge": false
               },
               {
@@ -1270,36 +1272,25 @@
                   "I"
                 ],
                 "dge": false
-              }
-            ],
-            "naehrwerte": "Fett: 9,5g / davon gesättigte Fettsäuren: 5,7g / KH: 23,3g / Zucker: g / Kilokalorien: 253,1kcal / Salz: 0,7g / Kilojoule: 1125,6kJ / Eiweiß (Protein): 8,9g"
-          },
-          {
-            "kategorie": "Gemüse",
-            "name": "Rahmsauerkraut",
-            "codes": [
-              "1",
-              "G",
-              "I"
-            ],
-            "komponenten": [
+              },
               {
-                "text": "Nährwerte",
+                "text": "Vollkorn Nudel",
                 "codes": [],
                 "dge": false
               }
             ],
-            "naehrwerte": ""
+            "naehrwerte": "Fett: 26g / davon gesättigte Fettsäuren: 8,8g / KH: 89g / Zucker: 0g / Kilokalorien: 773kcal / Salz: 1,9g / Kilojoule: 3297,6kJ / Eiweiß (Protein): 37,3g"
           },
           {
             "kategorie": "Salat",
-            "name": "Bunter Blattsalat Lollo Rosso/Bionda Eichblatt mit Joghurtdressing",
+            "name": "Gurkensalat",
             "codes": [
-              "C",
-              "G"
+              "3",
+              "5",
+              "L"
             ],
             "komponenten": [],
-            "naehrwerte": "Fett: 3,4g / davon gesättigte Fettsäuren: 0,7g / KH: 2,5g / Zucker: 2g / Kilokalorien: 45kcal / Salz: 0,3g / Kilojoule: 186,1kJ / Eiweiß (Protein): 1g"
+            "naehrwerte": "Fett: 0,2g / davon gesättigte Fettsäuren: 0g / KH: 3,5g / Zucker: g / Kilokalorien: 34,8kcal / Salz: 0g / Kilojoule: 150,7kJ / Eiweiß (Protein): 469,2mg"
           },
           {
             "kategorie": "Pizza & Pasta",
@@ -1330,19 +1321,6 @@
             "naehrwerte": "Fett: 11,5g / davon gesättigte Fettsäuren: 3,6g / KH: 80,5g / Zucker: 0g / Kilokalorien: 542,8kcal / Salz: 0,5g / Kilojoule: 2278,4kJ / Eiweiß (Protein): 24,7g"
           },
           {
-            "kategorie": "Dessert",
-            "name": "Stracciatellajoghurt",
-            "codes": [],
-            "komponenten": [
-              {
-                "text": "Nährwerte",
-                "codes": [],
-                "dge": false
-              }
-            ],
-            "naehrwerte": ""
-          },
-          {
             "kategorie": "Obst",
             "name": "Apfel",
             "codes": [],
@@ -1353,91 +1331,105 @@
       },
       {
         "tag": "Dienstag",
-        "datum": "08.12.2026",
-        "gerichte": []
+        "datum": "15.12.2026",
+        "gerichte": [
+          {
+            "kategorie": "Birnenquark G",
+            "name": "Müsliriegel",
+            "codes": [
+              "A",
+              "A1",
+              "A3",
+              "A4",
+              "E",
+              "G"
+            ],
+            "komponenten": [],
+            "naehrwerte": ""
+          }
+        ]
       },
       {
         "tag": "Mittwoch",
-        "datum": "09.12.2026",
+        "datum": "16.12.2026",
         "gerichte": [
           {
             "kategorie": "Tagesgericht",
-            "name": "2 Stück Geflügel Wienerwürstchen dazu bunter Nudelsalat",
+            "name": "Hähnchengeschnetzeltes in Rahmsauce dazu Langkornreis",
             "codes": [],
             "komponenten": [
               {
-                "text": "Geflügel Wiener",
+                "text": "Geschnetzeltes Huhn",
                 "codes": [
-                  "2",
-                  "3",
-                  "8",
-                  "G",
-                  "I",
-                  "J"
+                  "G"
                 ],
                 "dge": false
               },
               {
-                "text": "Nudelsalat",
-                "codes": [
-                  "2",
-                  "A",
-                  "A1",
-                  "J"
-                ],
+                "text": "Reis",
+                "codes": [],
                 "dge": false
               }
             ],
-            "naehrwerte": "Fett: 2,8g / davon gesättigte Fettsäuren: 1,1g / KH: 65,6g / Zucker: 0g / Kilokalorien: 568,4kcal / Salz: 0,1g / Kilojoule: 2442,1kJ / Eiweiß (Protein): 7,5g"
+            "naehrwerte": "Fett: 2,8g / davon gesättigte Fettsäuren: 1,1g / KH: 62,8g / Zucker: 0g / Kilokalorien: 591,9kcal / Salz: 0,1g / Kilojoule: 1671,4kJ / Eiweiß (Protein): 6,9g"
           },
           {
             "kategorie": "Vegetarisch",
-            "name": "Blumenkohl-Käse Bratling mit Kräuterquark und Cous Cous",
+            "name": "Vegetarische Frühlingsrolle dazu süß-sauer Sauce und Asiangemüseudeln mit Paprika Möhren Weißkohl",
             "codes": [],
             "komponenten": [
               {
-                "text": "Blumenkohl - Käse Medaillon",
+                "text": "Vegetarische Frühlingsrolle",
                 "codes": [],
                 "dge": false
               },
               {
-                "text": "Kräuter Quark",
+                "text": "Süß Sauer Sauce",
                 "codes": [
                   "3",
                   "5",
-                  "G",
+                  "K",
                   "L"
                 ],
                 "dge": false
               },
               {
-                "text": "Cous Cous",
+                "text": "Gemüsenudeln",
                 "codes": [
                   "A",
-                  "I"
+                  "A1",
+                  "F",
+                  "K"
                 ],
                 "dge": false
               }
             ],
-            "naehrwerte": "Fett: 10,5g / davon gesättigte Fettsäuren: 1,6g / KH: 5,1g / Zucker: 0,1g / Kilokalorien: 500,7kcal / Salz: 0,1g / Kilojoule: 619,2kJ / Eiweiß (Protein): 3,8g"
+            "naehrwerte": "Fett: 29,9g / davon gesättigte Fettsäuren: 13,2g / KH: 71,4g / Zucker: g / Kilokalorien: 708kcal / Salz: 1,5g / Kilojoule: 2965,1kJ / Eiweiß (Protein): 20,5g"
           },
           {
             "kategorie": "Gemüse",
-            "name": "Mischgemüse Erbsen, Möhren",
+            "name": "oder wahlweise",
             "codes": [],
-            "komponenten": [],
-            "naehrwerte": ""
+            "komponenten": [
+              {
+                "text": "Sommergemüse Erbsen,",
+                "codes": [],
+                "dge": false
+              },
+              {
+                "text": "Möhren, Bohnen Blumenkohl",
+                "codes": [],
+                "dge": false
+              }
+            ],
+            "naehrwerte": "Fett: 0,7g / davon gesättigte Fettsäuren: 0,2g / KH: 10,2g / Zucker: 7,1g / Kilokalorien: 71,6kcal / Salz: 0,2g / Kilojoule: 300,1kJ / Eiweiß (Protein): 5,4g"
           },
           {
             "kategorie": "Salat",
-            "name": "Eisbergsalat Dressing American",
-            "codes": [
-              "1",
-              "C",
-              "J"
-            ],
+            "name": "Pusztasalat mit Weißkohl und Paprika",
+            "codes": [],
             "komponenten": [],
-            "naehrwerte": "Fett: 6,5g / davon gesättigte Fettsäuren: 0,6g / KH: 5,4g / Zucker: g / Kilokalorien: 85,2kcal / Salz: 0,5g / Kilojoule: 353,5kJ / Eiweiß (Protein): 954,3mg"
+            "naehrwerte": "Fett: 0,2g / davon gesättigte Fettsäuren: 0g / KH: 3g / Zucker: 0g / Kilokalorien: 38,3kcal / Salz: 0,2g / Kilojoule: 165,3kJ / Eiweiß (Protein): 889,6mg"
           },
           {
             "kategorie": "Pizza & Pasta",
@@ -1468,13 +1460,13 @@
             "naehrwerte": "Fett: 15,9g / davon gesättigte Fettsäuren: 5,2g / KH: 86,4g / Zucker: 0g / Kilokalorien: 641,7kcal / Salz: 0,5g / Kilojoule: 2695kJ / Eiweiß (Protein): 32,1g"
           },
           {
-            "kategorie": "Dessert",
-            "name": "Fruchtquark Apfel Pfirsich",
+            "kategorie": "Birnenquark G",
+            "name": "Beerenjoghurt",
             "codes": [
               "G"
             ],
             "komponenten": [],
-            "naehrwerte": ""
+            "naehrwerte": "Fett: 0g / davon gesättigte Fettsäuren: 0g / KH: 11g / Zucker: 0g / Kilokalorien: 109,8kcal / Salz: 0g / Kilojoule: 392,3kJ / Eiweiß (Protein): 1,5µg"
           },
           {
             "kategorie": "Obst",
@@ -1487,88 +1479,73 @@
       },
       {
         "tag": "Donnerstag",
-        "datum": "10.12.2026",
+        "datum": "17.12.2026",
         "gerichte": [
           {
             "kategorie": "Tagesgericht",
-            "name": "2 St Fleischklößchen Geflügel in Tomatensauce mit Vollkornreis",
+            "name": "Geflügel Currywurst mit leckerer Sauce und Kartoffelspalten",
             "codes": [],
             "komponenten": [
               {
-                "text": "Geflügelkräuterbällchen",
+                "text": "Geflügelbratwurst",
                 "codes": [
-                  "8",
-                  "A",
-                  "A1",
-                  "C",
-                  "I"
+                  "3",
+                  "5",
+                  "8"
                 ],
                 "dge": false
               },
               {
-                "text": "Tomaten Basilikumsauce",
-                "codes": [
-                  "1",
-                  "I"
-                ],
+                "text": "Currywurstsauce",
+                "codes": [],
                 "dge": false
               },
               {
-                "text": "Vollkornreis",
+                "text": "Kartoffelspalten",
                 "codes": [],
                 "dge": false
               }
             ],
-            "naehrwerte": "Fett: 1,9g / davon gesättigte Fettsäuren: 0,5g / KH: 66g / Zucker: 0g / Kilokalorien: 511,9kcal / Salz: 0g / Kilojoule: 1346,7kJ / Eiweiß (Protein): 6,3g"
+            "naehrwerte": "Fett: 18,6g / davon gesättigte Fettsäuren: 8,1g / KH: 54,6g / Zucker: 0,5g / Kilokalorien: 482,1kcal / Salz: 5,1g / Kilojoule: 2018,3kJ / Eiweiß (Protein): 21,5g"
           },
           {
             "kategorie": "Vegetarisch",
-            "name": "Mailänder Gnocchi Pfanne mit Paprika, Zucchini, und Zwiebeln dazu Tomatensauce",
+            "name": "Fleischfreier Bratling \"Valess\" Schnitzel aus Milch mit Käsesauce dazu Vollkornnudeln",
             "codes": [],
             "komponenten": [
               {
-                "text": "Gnochipfanne",
+                "text": "Valess Schnitzel",
                 "codes": [
                   "A",
                   "A1",
-                  "C"
+                  "A4",
+                  "C",
+                  "G"
                 ],
                 "dge": false
               },
               {
-                "text": "Tomaten Basilikumsauce",
+                "text": "Käsesauce",
                 "codes": [
-                  "1",
+                  "G",
                   "I"
                 ],
                 "dge": false
-              }
-            ],
-            "naehrwerte": "Fett: 12,8g / davon gesättigte Fettsäuren: 2,5g / KH: 130,9g / Zucker: g / Kilokalorien: 701,7kcal / Salz: 3,9g / Kilojoule: 2970,4kJ / Eiweiß (Protein): 12,5g"
-          },
-          {
-            "kategorie": "Gemüse",
-            "name": "Blumenkohl",
-            "codes": [],
-            "komponenten": [
+              },
               {
-                "text": "Fett: 0,6g / davon gesättigte Fettsäuren: 0,2g / KH: 14,7g / Zucker: / Kilokalorien: 99,2kcal / Salz: 0g / Kilojoule: 415,6kJ / Eiweiß (Protein): 8,2g",
+                "text": "Vollkorn Nudeln",
                 "codes": [],
                 "dge": false
               }
             ],
-            "naehrwerte": ""
+            "naehrwerte": "Fett: 13,6g / davon gesättigte Fettsäuren: 3,4g / KH: 82,7g / Zucker: 0,9g / Kilokalorien: 604,5kcal / Salz: 1,4g / Kilojoule: 2590,8kJ / Eiweiß (Protein): 26,9g"
           },
           {
             "kategorie": "Salat",
-            "name": "Gurkensalat",
-            "codes": [
-              "3",
-              "5",
-              "L"
-            ],
+            "name": "Farmersalat Weißkohl, Möhren, Sellerie, Äpfel",
+            "codes": [],
             "komponenten": [],
-            "naehrwerte": "Fett: 0,2g / davon gesättigte Fettsäuren: 0g / KH: 3,5g / Zucker: g / Kilokalorien: 34,8kcal / Salz: 0g / Kilojoule: 150,7kJ / Eiweiß (Protein): 469,2mg"
+            "naehrwerte": "Fett: 2,9g / davon gesättigte Fettsäuren: 0,4g / KH: 6,2g / Zucker: 0g / Kilokalorien: 68,9kcal / Salz: 0,1g / Kilojoule: 289,9kJ / Eiweiß (Protein): 2,1g"
           },
           {
             "kategorie": "Pizza & Pasta",
@@ -1607,24 +1584,6 @@
             "naehrwerte": "Fett: 19,9g / davon gesättigte Fettsäuren: 9,8g / KH: 80,6g / Zucker: 0,1g / Kilokalorien: 635,4kcal / Salz: 1,9g / Kilojoule: 2690,5kJ / Eiweiß (Protein): 24,8g"
           },
           {
-            "kategorie": "Dessert",
-            "name": "Kuchenstück",
-            "codes": [
-              "A",
-              "A1",
-              "C",
-              "G"
-            ],
-            "komponenten": [
-              {
-                "text": "Fett: 0,2g / davon gesättigte Fettsäuren: 0,1g / KH: 9,5g / Zucker: g / Kilokalorien: 91,2kcal / Salz: 0,1g / Kilojoule: 391,1kJ / Eiweiß (Protein): 12g",
-                "codes": [],
-                "dge": false
-              }
-            ],
-            "naehrwerte": ""
-          },
-          {
             "kategorie": "Obst",
             "name": "Apfel",
             "codes": [],
@@ -1635,14 +1594,13 @@
       },
       {
         "tag": "Freitag",
-        "datum": "11.12.2026",
+        "datum": "18.12.2026",
         "gerichte": []
       }
     ],
     "hinweise": [
       "Bis zur angestrebten Zertifizierung durch die Deutsche Gesellschaft für Ernährung sind die Hauptkomponenten der jeweiligen Gerichte grün markiert",
       "Die grün hinterlegten Komponenten entsprechen dem „DGE-Qualitätsstandard für die Verpflegung in Schulen“ und wurden von der Deutschen Gesellschaft für Ernährung e.V. (DGE) als eine Menülinie zertifiziert und mit dem DGE-Logo ausgezeichnet.",
-      "Alle Angaben basieren auf der Grundlage unserer Rezepturen. Bei Fragen, Wünschen oder Anregungen wenden Sie sich bitte an den Betriebsleiter. Änderungen im Speiseplan sind vorbehalten. Wir sind ein EU-zertifizierter Auslieferungsbetrieb.",
       "Alle Angaben basieren auf der Grundlage unserer Rezepturen. Bei Fragen, Wünschen oder Anregungen wenden Sie sich bitte an den Betriebsleiter. Änderungen im Speiseplan sind vorbehalten. Wir sind ein EU-zertifizierter Auslieferungsbetrieb.",
       "Alle Angaben basieren auf der Grundlage unserer Rezepturen. Bei Fragen, Wünschen oder Anregungen wenden Sie sich bitte an den Betriebsleiter. Änderungen im Speiseplan sind vorbehalten. Wir sind ein EU-zertifizierter Auslieferungsbetrieb."
     ],
@@ -1744,98 +1702,10 @@
         },
         {
           "code": "N",
-          "text": "enthält Weichtiere 1 mit Farbstoff"
-        },
-        {
-          "code": "2",
-          "text": "mit Konservierungsstoff"
-        },
-        {
-          "code": "3",
-          "text": "mit Antioxidationsmittel"
-        },
-        {
-          "code": "4",
-          "text": "mit Geschmacksverstärker"
-        },
-        {
-          "code": "5",
-          "text": "geschwefelt"
-        },
-        {
-          "code": "6",
-          "text": "geschwärzt"
-        },
-        {
-          "code": "7",
-          "text": "gewachst"
-        },
-        {
-          "code": "8",
-          "text": "mit Phosphat"
-        },
-        {
-          "code": "9",
-          "text": "mit Süßungsmittel(n)"
-        },
-        {
-          "code": "10",
-          "text": "mit einer Zuckerart und Süßungsmittel Allergene und daraus hergestellte Erzeugnisse: A enthält Gluten - A1 aus Weizen, A2 aus Roggen, A3 aus Gerste, A4 aus Hafer, A5 aus Dinkel"
-        },
-        {
-          "code": "B",
-          "text": "enthält Krebstiere"
-        },
-        {
-          "code": "C",
-          "text": "enthält Ei"
-        },
-        {
-          "code": "D",
-          "text": "enthält Fisch"
-        },
-        {
-          "code": "E",
-          "text": "enthält Erdnüsse"
-        },
-        {
-          "code": "F",
-          "text": "enthält Soja"
-        },
-        {
-          "code": "G",
-          "text": "enthält Milch einschl. Laktose"
-        },
-        {
-          "code": "H",
-          "text": "enthält Schalenfrüchte - H1 aus Mandeln, H2 aus Haselnuss, H3 aus Walnuss, H4 aus Cashewnuss, H5 aus Pekanuss, H6 aus Paranuss, H7 aus Pistazie, H8 aus Macadamianuss"
-        },
-        {
-          "code": "I",
-          "text": "enthält Sellerie"
-        },
-        {
-          "code": "J",
-          "text": "enthält Senf"
-        },
-        {
-          "code": "K",
-          "text": "enthält Sesam"
-        },
-        {
-          "code": "L",
-          "text": "enthält Schwefeldioxid; Sulfite"
-        },
-        {
-          "code": "M",
-          "text": "enthält Lupine"
-        },
-        {
-          "code": "N",
           "text": "enthält Weichtiere"
         }
       ]
     }
   },
-  "generatedAt": "2026-12-13T08:42:25.969Z"
+  "generatedAt": "2026-12-13T22:10:18.692Z"
 }
