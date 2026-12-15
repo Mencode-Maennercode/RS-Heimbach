@@ -198,6 +198,7 @@
       "anrede": "Fr.",
       "rolle": "Lehrer*in",
       "faecher": [
+        "Mathematik",
         "Musik",
         "Chemie"
       ],
@@ -1707,5 +1708,5 @@
       ]
     }
   },
-  "generatedAt": "2026-12-14T14:28:24.718Z"
+  "generatedAt": "2026-12-15T06:56:22.436Z"
 }
