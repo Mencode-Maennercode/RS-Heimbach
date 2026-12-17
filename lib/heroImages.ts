@@ -1,13 +1,15 @@
 // Zentrale Zuordnung: ein Hero-Bild pro Hauptmenü-Bereich.
 // Alle Unterseiten eines Bereichs teilen sich dasselbe Bild.
-// Bilder: frei nutzbar (Pexels-Lizenz), moderner deutscher Schulkontext.
+// Bilder: KI-generiert (Krea, Modell "Krea 2 Large", 17.12.2026), ohne Personen
+// und ohne Text -- keine fremden Fotos (Rundverfuegung Urheberrecht 12/2026).
+// Im Impressum unter "Bildnachweis" als KI-generiert gekennzeichnet.
 
 export const heroImages = {
-  unsereSchule: "/hero/unsere-schule.jpg",
-  schulalltag: "/hero/schulalltag.jpg",
-  beratungService: "/hero/beratung-service.jpg",
-  anmeldung: "/hero/aktuelles.jpg",
-  kontakt: "/hero/kontakt.jpg",
+  unsereSchule: "/hero/ki-flur.jpg",
+  schulalltag: "/hero/ki-klassenraum.jpg",
+  beratungService: "/hero/ki-beratung.jpg",
+  anmeldung: "/hero/ki-schreibtisch.jpg",
+  kontakt: "/hero/ki-eingang.jpg",
 } as const;
 
 /**

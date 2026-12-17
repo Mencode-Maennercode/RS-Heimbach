@@ -28,8 +28,8 @@ export default function GanztagTeaser() {
           >
             <div className="relative rounded-3xl overflow-hidden shadow-2xl shadow-teal-900/20 aspect-[4/3]">
               <Image
-                src="/images/ganztag-unterricht.jpg"
-                alt="Schüler im Unterricht"
+                src="/images/ki-ganztag.jpg"
+                alt="Bücher, Buntstifte und Globus auf einem Tisch im Klassenraum"
                 fill
                 className="object-cover"
               />

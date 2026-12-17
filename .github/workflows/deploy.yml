@@ -56,6 +56,13 @@ jobs:
           echo "${{ secrets.DEPLOY_SSH_KEY }}" > ~/.ssh/deploy_key
           chmod 600 ~/.ssh/deploy_key
           echo "${{ secrets.DEPLOY_KNOWN_HOSTS }}" > ~/.ssh/known_hosts
+          # Vorschau (loescht nichts): Dateien auf dem Server, die nicht mehr
+          # zur Seite gehoeren -- Pruefung vor dem Umstieg auf --delete.
+          echo "=== Wuerde geloescht werden: ==="
+          rsync -rltzn --delete --exclude='.well-known/' -i \
+            -e "ssh -i ~/.ssh/deploy_key -p 66" \
+            ./out/ webadmin@178.63.8.82:/srv/website/ | grep '^\*deleting' || true
+          echo "=== Ende der Liste ==="
           rsync -rltz --chmod=D755,F644 \
             -e "ssh -i ~/.ssh/deploy_key -p 66" \
             ./out/ webadmin@178.63.8.82:/srv/website/

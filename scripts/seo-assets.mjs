@@ -17,11 +17,10 @@ const ROOT = process.cwd();
 const PUBLIC = path.join(ROOT, "public");
 const TEAL = "#0a5a54";
 
-/** Quellfoto fuer das OG-Bild, mit Rueckfallebene falls umbenannt. */
+/** Quelle fuer das OG-Bild: Standbild der KI-Skizze aus dem Startseiten-Video
+ *  (scripts/assets, wird nicht mit veroeffentlicht). Keine fremden Fotos. */
 const SOURCE_CANDIDATES = [
-  "images/schulhof-eyecatcher.jpg",
-  "hero/unsere-schule.jpg",
-  "hero/schulalltag.jpg",
+  "../scripts/assets/og-basis-skizze.jpg",
 ];
 
 function findSource() {

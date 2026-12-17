@@ -17,7 +17,7 @@ export default function ImpressumPage() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 prose prose-slate max-w-none">
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 }} className="space-y-8">
             <div className="bg-[#f8f9ff] rounded-2xl p-7">
-              <h2 className="text-xl font-black text-[#1a3a6b] mb-4">Angaben gemäß § 5 TMG</h2>
+              <h2 className="text-xl font-black text-[#1a3a6b] mb-4">Angaben gemäß § 5 DDG</h2>
               <p className="text-slate-700">
                 <strong>{schoolInfo.name}</strong><br />
                 {schoolInfo.address}<br />
@@ -49,7 +49,7 @@ export default function ImpressumPage() {
               <h2 className="text-xl font-black text-[#1a3a6b] mb-4">Zuständige Aufsichtsbehörde</h2>
               <p className="text-slate-700">
                 Bezirksregierung Köln<br />
-                Zeughausstraße 2–10<br />
+                Zeughausstraße 2–8<br />
                 50667 Köln
               </p>
             </div>
@@ -79,9 +79,9 @@ export default function ImpressumPage() {
               <p className="text-slate-600 text-sm leading-relaxed">
                 Die Inhalte dieser Website wurden mit größter Sorgfalt erstellt. Für die Richtigkeit,
                 Vollständigkeit und Aktualität der Inhalte übernehmen wir jedoch keine Gewähr. Als
-                Diensteanbieter sind wir gemäß § 7 Abs. 1 TMG für eigene Inhalte auf diesen Seiten nach
-                den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 TMG sind wir als
-                Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde
+                Diensteanbieter sind wir für eigene Inhalte auf diesen Seiten nach den allgemeinen
+                Gesetzen verantwortlich. Wir sind als Diensteanbieter jedoch nicht verpflichtet,
+                übermittelte oder gespeicherte fremde
                 Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige
                 Tätigkeit hinweisen. Bei Bekanntwerden entsprechender Rechtsverletzungen werden wir
                 diese Inhalte umgehend entfernen.
@@ -116,12 +116,28 @@ export default function ImpressumPage() {
 
             <div className="bg-[#f8f9ff] rounded-2xl p-7">
               <h2 className="text-xl font-black text-[#1a3a6b] mb-4">Bildnachweis</h2>
-              <p className="text-slate-600 text-sm leading-relaxed">
-                Die meisten Fotografien auf dieser Website (u. a. Kollegium, Schulleitung, Schulleben,
-                Instagram-Beiträge) sind eigene Aufnahmen der {schoolInfo.name}. Einzelne Symbolbilder
-                ohne erkennbaren Bezug zu unserer Schule stammen von der Bildagentur Unsplash Inc. und
-                werden gemäß der Unsplash-Lizenz genutzt.
-              </p>
+              <ul className="text-slate-600 text-sm leading-relaxed list-disc pl-5 space-y-1.5">
+                <li>
+                  <strong>Porträtfotos</strong> von Kollegium, Schulleitung und Team: Aufnahmen eines
+                  Berufsfotografen.
+                </li>
+                <li>
+                  <strong>Fotos aus dem Schulleben</strong> (z. B. Mensa, Schülervertretung, Förderverein,
+                  Projekte): eigene Aufnahmen der {schoolInfo.name} bzw. ihres Fördervereins.
+                </li>
+                <li>
+                  <strong>Instagram-Beiträge</strong> auf der Startseite: aus dem Instagram-Kanal der
+                  Schule (@{schoolInfo.instagram}).
+                </li>
+                <li>
+                  <strong>Symbolbilder</strong> in den Seitenköpfen und im Ganztags-Bereich der Startseite
+                  sowie die <strong>gezeichnete Skizze</strong> des Schulgebäudes auf der Startseite: mit
+                  künstlicher Intelligenz erstellt (KI-generiert). Sie zeigen keine realen Personen.
+                </li>
+                <li>
+                  <strong>Symbole (Icons)</strong>: Lucide, Open Source (ISC-Lizenz).
+                </li>
+              </ul>
             </div>
           </motion.div>
         </div>

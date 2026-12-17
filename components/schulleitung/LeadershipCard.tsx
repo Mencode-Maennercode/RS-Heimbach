@@ -3,7 +3,6 @@
 import { motion } from "framer-motion";
 import Image from "next/image";
 import { Mail, Phone } from "lucide-react";
-import { useEffect, useRef, useState } from "react";
 
 type Person = {
   name: string;
@@ -15,49 +14,8 @@ type Person = {
   email: string;
 };
 
-// Oster-Ei: 5x Rechtsklick binnen 5s (Desktop) bzw. 5x Antippen binnen 3s
-// (Mobil) auf Werners Foto tauscht es 10s lang gegen das Karnevalsfoto.
-const WERNER_SWAP_IMAGE = "/images/schulleitung/werner1.jpg";
-const SWAP_DURATION_MS = 10_000;
-const CLICKS_NEEDED = 5;
-const DESKTOP_WINDOW_MS = 5_000;
-const MOBILE_WINDOW_MS = 3_000;
-
 export default function LeadershipCard({ person, index }: { person: Person; index: number }) {
-  const isWerner = person.name.toLowerCase().includes("werner");
-  const [swapped, setSwapped] = useState(false);
-  const clickTimestamps = useRef<number[]>([]);
-  const revertTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
-
-  useEffect(() => {
-    return () => {
-      if (revertTimer.current) clearTimeout(revertTimer.current);
-    };
-  }, []);
-
-  function registerClick(windowMs: number) {
-    const now = Date.now();
-    clickTimestamps.current = [...clickTimestamps.current.filter((t) => now - t < windowMs), now];
-    if (clickTimestamps.current.length >= CLICKS_NEEDED) {
-      clickTimestamps.current = [];
-      setSwapped(true);
-      if (revertTimer.current) clearTimeout(revertTimer.current);
-      revertTimer.current = setTimeout(() => setSwapped(false), SWAP_DURATION_MS);
-    }
-  }
-
-  function handleContextMenu(e: React.MouseEvent) {
-    if (!isWerner) return;
-    e.preventDefault();
-    registerClick(DESKTOP_WINDOW_MS);
-  }
-
-  function handleTouchEnd() {
-    if (!isWerner) return;
-    registerClick(MOBILE_WINDOW_MS);
-  }
-
-  const imageSrc = isWerner && swapped ? WERNER_SWAP_IMAGE : person.image;
+  const imageSrc = person.image;
 
   return (
     <motion.div
@@ -68,11 +26,7 @@ export default function LeadershipCard({ person, index }: { person: Person; inde
       className="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-400"
     >
       <div className="grid grid-cols-1 sm:grid-cols-[280px_1fr] gap-0">
-        <div
-          className="relative h-72 sm:h-full min-h-[280px]"
-          onContextMenu={handleContextMenu}
-          onTouchEnd={handleTouchEnd}
-        >
+        <div className="relative h-72 sm:h-full min-h-[280px]">
           <Image
             src={imageSrc}
             alt={person.name}

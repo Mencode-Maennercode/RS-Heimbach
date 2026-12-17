@@ -64,6 +64,10 @@ export default function InstagramLightbox({ post, instagramHandle, onClose }: In
           {/* Media */}
           <div className="relative bg-black w-full sm:w-3/5 aspect-square shrink-0">
             {isVideo ? (
+              // Ton bleibt dauerhaft aus: Musik in Reels ist nur fuer Instagram
+              // lizenziert, nicht fuer die Schul-Website (Rundverfuegung 12/2026).
+              // onVolumeChange schaltet zurueck, falls jemand ueber die
+              // Bedienleiste den Ton einschaltet.
               <video
                 className="w-full h-full object-contain"
                 controls
@@ -71,6 +75,9 @@ export default function InstagramLightbox({ post, instagramHandle, onClose }: In
                 muted
                 playsInline
                 poster={poster}
+                onVolumeChange={(e) => {
+                  if (!e.currentTarget.muted) e.currentTarget.muted = true;
+                }}
               >
                 <source src={current} type="video/mp4" />
               </video>
