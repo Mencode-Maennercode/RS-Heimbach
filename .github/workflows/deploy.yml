@@ -14,10 +14,12 @@ name: Build & Deploy (SFTP)
 #
 # server-dir zeigt auf /clickandbuilds/testheimbach -- das ist der Ordner,
 # auf den rs-heimbach.de aktuell zeigt (Stand 01.09.2026, siehe Migrations-
-# plan). Es wird bewusst NICHT geloescht+neu hochgeladen (kein
-# delete_remote_files), damit die Live-Seite waehrend eines Deploys nie
-# kurzzeitig leer/kaputt ist. Verwaiste Alt-Dateien bleiben liegen, das ist
-# fuer eine kleine Schulseite unkritisch.
+# plan). (Historisch -- seit 09.11.2026 Hetzner-Server, siehe Upload-Schritt.)
+#
+# Seit 17.12.2026 werden Dateien, die nicht mehr zur Seite gehoeren, beim
+# Deploy vom Server geloescht (rsync --delete-after). Grund: Rundverfuegung
+# der Bezirksregierung Koeln vom 08.12.2026 -- Abmahnungen betreffen auch
+# Bilder, die "geloescht" wurden, aber auf dem Server weiter abrufbar sind.
 on:
   schedule:
     - cron: "0 3 * * *" # 03:00 UTC = ~04:00/05:00 DE-Zeit (Winter/Sommer)
@@ -48,21 +50,16 @@ jobs:
 
       # Seit 09.11.2026 laeuft die Seite auf dem Hetzner-Server der IT-Firma
       # (nginx, Let's-Encrypt-Zertifikat dort). Upload per rsync ueber SSH mit
-      # Schluessel; ohne --delete, damit die Seite waehrend des Deploys nie
-      # kurzzeitig unvollstaendig ist.
+      # Schluessel. --delete-after entfernt Dateien, die nicht mehr in ./out
+      # liegen, erst NACH dem Upload -- die Seite ist waehrend des Deploys also
+      # nie unvollstaendig. .well-known/ (Let's Encrypt) bleibt unangetastet.
+      # -i protokolliert jede geaenderte/geloeschte Datei im Log (Nachweis).
       - name: Per rsync/SSH hochladen
         run: |
           mkdir -p ~/.ssh
           echo "${{ secrets.DEPLOY_SSH_KEY }}" > ~/.ssh/deploy_key
           chmod 600 ~/.ssh/deploy_key
           echo "${{ secrets.DEPLOY_KNOWN_HOSTS }}" > ~/.ssh/known_hosts
-          # Vorschau (loescht nichts): Dateien auf dem Server, die nicht mehr
-          # zur Seite gehoeren -- Pruefung vor dem Umstieg auf --delete.
-          echo "=== Wuerde geloescht werden: ==="
-          rsync -rltzn --delete --exclude='.well-known/' -i \
-            -e "ssh -i ~/.ssh/deploy_key -p 66" \
-            ./out/ webadmin@178.63.8.82:/srv/website/ | grep '^\*deleting' || true
-          echo "=== Ende der Liste ==="
-          rsync -rltz --chmod=D755,F644 \
+          rsync -rltz --delete-after --exclude='.well-known/' -i --chmod=D755,F644 \
             -e "ssh -i ~/.ssh/deploy_key -p 66" \
             ./out/ webadmin@178.63.8.82:/srv/website/
